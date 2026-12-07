@@ -1,0 +1,48 @@
+# Byte compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution and build artefacts
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+
+# Editor and operating system files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Generated analysis output
+demo_run/
+clonoscale_demo/
+examples/output/
+examples/*.tsv
+examples/*.csv
+examples/*.png
+results/
+*_metrics.tsv
+*_profiles.tsv
+*_group_tests.tsv
+*.png

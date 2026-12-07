@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "clonoscale"
+abstract: >-
+  Depth standardized clonal architecture metrics for immune receptor
+  repertoires. Samples are standardized by estimated completeness rather than
+  by read count, then summarised by Hill number diversity profiles and a
+  bounded clonal expansion index.
+version: "0.1.0"
+date-released: "2026-12-07"
+license: MIT
+type: software
+repository-code: "https://github.com/kshitijbapat2001/clonoscale"
+url: "https://github.com/kshitijbapat2001/clonoscale"
+keywords:
+  - immunoinformatics
+  - immune repertoire
+  - AIRR
+  - TCR
+  - BCR
+  - clonality
+  - diversity
+  - Hill numbers
+  - rarefaction
+  - precision medicine
+authors:
+  - given-names: "Kshitij"
+    family-names: "Bapat"
+    email: "kshitijbapat2001@gmail.com"
+    orcid: "https://orcid.org/0009-0003-8694-5303"
